@@ -3,6 +3,6 @@
 <style>html,body{margin:0;height:100%;background:#0a0a0b;color:#d8d8dc;font:16px sans-serif}#c{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
 #c img{width:120px;border-radius:26px}#b{width:200px;height:8px;background:#222;border-radius:4px;overflow:hidden}#b i{display:block;height:100%;width:0;background:#c0302a}</style></head>
 <body><div id="c"><img src="icon-512.png" alt=""><div>Cargando ECOS…</div><div id="b"><i></i></div></div>
-<script>(async()=>{const n=3,v='1798193473';let h='',k=0;const bar=document.querySelector('#b i');
+<script>(async()=>{const n=3,v='1798247853';let h='',k=0;const bar=document.querySelector('#b i');
 try{const r=await Promise.all(Array.from({length:n},(_,i)=>fetch('ecos'+(i+1)+'.txt?v='+v).then(x=>{if(!x.ok)throw 0;return x.text()}).then(t=>{bar.style.width=(++k/n*100)+'%';return t})));
 h=r.join('');document.open();document.write(h);document.close();}catch(e){document.querySelector('#c div').textContent='No se ha podido cargar. Revisa la conexión y vuelve a abrir.';}})();</script></body></html>
