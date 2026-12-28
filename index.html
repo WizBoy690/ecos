@@ -3,7 +3,7 @@
 <style>html,body{margin:0;height:100%;background:#0a0a0b;color:#d8d8dc;font:16px sans-serif}#c{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
 #c img{width:120px;border-radius:26px}#b{width:200px;height:8px;background:#222;border-radius:4px;overflow:hidden}#b i{display:block;height:100%;width:0;background:#c0302a}</style></head>
 <body><div id="c"><img src="icon-512.png" alt=""><div>Cargando ECOS…</div><div id="b"><i></i></div></div>
-<script>(async()=>{const n=3,v='1798389533';let h='',k=0;const bar=document.querySelector('#b i');
+<script>(async()=>{const n=3,v='1798431053';let h='',k=0;const bar=document.querySelector('#b i');
 const baja=(i,k)=>fetch('ecos'+(i+1)+'.txt?v='+v+(k?'&r='+Date.now():''),k?{cache:'reload'}:{}).then(x=>{if(!x.ok)throw 0;return x.text()}).then(t=>{if(t.startsWith(v+'|'))return t.slice(v.length+1);if(k<2)return baja(i,k+1);
  if(!/[?&]n=/.test(location.search)){location.replace(location.pathname+'?n='+Date.now());return new Promise(()=>{})}throw 0});
 try{const r=await Promise.all(Array.from({length:n},(_,i)=>baja(i,0).then(t=>{bar.style.width=(++k/n*100)+'%';return t})));
